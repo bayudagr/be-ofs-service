@@ -1,0 +1,23 @@
+app:
+    name: "Ofs-Local"
+    service_name: "be-ofs-go"
+    mode: "development"
+base_url:
+    api: "http://localhost:9001"
+infrastructure:
+    database:
+        portal:
+            host: "127.0.0.1"
+            port: 3306
+            dbname: "dbofs_main"
+            usr: "root"
+            pwd: "Just4you123!"
+            dbengine: "mysql"
+        session:
+            host: "127.0.0.1"
+            port: 3306
+            dbname: "dbofs_main"
+            usr: "root"
+            pwd: "Just4you123!"
+            dbengine: "mysql"
+        session_from_db: false
